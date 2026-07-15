@@ -1,2 +1,2 @@
-# E.S.-OS-html
-E.S. OS (HTML)
+# E.S.-OS-lite
+E.S. OS (lite)
